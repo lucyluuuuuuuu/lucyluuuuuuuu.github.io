@@ -1,11 +1,11 @@
 {
   "id": "interface",
   "type": "chapter",
-  "eyebrow": "03 / SIMPLIFY THE INTERFACE",
+  "eyebrow": "MAKING THE TRADEOFF VISIBLE",
   "title": "Show the controls when the task needs them.",
   "intro": [
-    "Build / Compose and Motion / Camera tabs helped me explore the system in an early executable prototype. But they also asked creators to understand the organization of the tool before making a simple edit.",
-    "I moved toward a contextual interface: select an object to inspect it, explicitly enter path editing to work on movement, and open Film Preview when it is time to assemble the sequence."
+    "The early executable prototype exposed Build / Compose and Motion / Camera as permanent tabs. It helped me explore the system, but placed its full organization in front of the creator.",
+    "On October 22, I revised the interaction around explicit tasks: select an object to inspect it, enter Add / Edit Path to refine movement, and open Film Preview to assemble the sequence. Selecting an object alone would not open its path."
   ],
   "blocks": [
     {
@@ -51,7 +51,7 @@
     {
       "type": "text",
       "body": [
-        "The same distinction mattered in the monitor: checking another camera’s view should not silently replace a shot’s camera. I kept preview and editing intent separate so that exploration did not become an accidental change."
+        "The change made the entry into manual editing explicit while preserving the underlying capability. The prototype and delivered interface show this change; they do not establish a measured reduction in learning time."
       ]
     }
   ],

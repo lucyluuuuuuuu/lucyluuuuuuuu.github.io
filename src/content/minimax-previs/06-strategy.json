@@ -1,0 +1,45 @@
+{
+  "id": "strategy",
+  "type": "chapter",
+  "tone": "lavender",
+  "eyebrow": "REVISITING THE PRODUCT’S VALUE",
+  "title": "Why keep building when Blender can also connect to an Agent?",
+  "intro": [
+    "On October 26, I raised the Blender MCP question again. It tested the direction we were already developing: what would make a dedicated previs experience worth continuing?",
+    "Across the product discussions and design decisions, four reasons guided the work. Together, they positioned previs as a reusable part of creation inside MiniMax Design."
+  ],
+  "blocks": [
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Keep the creative process connected.",
+          "text": "Move from an idea to staging, local revisions and export back to the canvas, where the creator can continue generating and making the video."
+        },
+        {
+          "title": "Give ordinary creators a way in.",
+          "text": "Use the existing Agent conversation, editable examples and guided practice to help someone start with what they want to shoot."
+        },
+        {
+          "title": "Benefit from stronger models.",
+          "text": "Let modeling capability evolve beneath the shooting workflow. Professional tools could also become part of that foundation."
+        },
+        {
+          "title": "Keep useful work available for reuse.",
+          "text": "Retain editable scenes and shooting plans so the next creation can build on prior work. Editable examples provide a concrete starting point for that direction."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "THE INVESTMENT DIRECTION",
+      "text": "Turn a rehearsal into something the creator can keep working with."
+    },
+    {
+      "type": "text",
+      "body": [
+        "These reasons explain the product direction. Whether this workflow feels smoother than an alternative needs real-task evidence. The next internal review exposed a more immediate challenge: could a newcomer understand how to begin?"
+      ]
+    }
+  ]
+}

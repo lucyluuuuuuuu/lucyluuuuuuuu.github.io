@@ -7,11 +7,15 @@
 入口为 `/work/MiniMax-Previs/`，首页顺序由 `src/data/projects.json` 决定。这个新案例使用共享章节，桌面、平板和手机不需要分别修改正文：
 
 - `src/content/minimax-previs/00-overview.json`：首屏标题、角色、团队、封面及章节跳转。
-- `01-opportunity.json` 至 `09-reflection.json`：问题、产品方向、三项设计决策、实现、引导、交付及反思。
+- `01-opportunity.json` 至 `05-simplify.json`：拍摄控制问题、模型机会与负责人质疑、两层结构、拍摄模型、Agent 与人工分工、界面迭代。
+- `06-strategy.json`：Blender MCP 追问与继续投入的四项理由（站内流程、新手入口、建模演进、可复用资产）。
+- `07-onboarding.json`、`06-making.json`、`08-delivery.json`、`09-reflection.json`：上手、个人交付职责、交付事实与反思；实际顺序以布局清单为准。
 - `src/design/pages/minimax-previs/index.json`：三个断点的章节顺序；章节文件中的 `caseStudy` 对应正文文件名。
 - `src/pages/case-study.mjs`：共用章节渲染器。支持文字、图片、左右排版、前后对照、关系图、步骤和职责说明。
 - `src/styles/design/case-study.css`：仅作用于新案例的排版。导航、Logo、页尾沿用全站组件及动画。
 - `public/assets/images/minimax-previs/`：公开素材。真实桌面截图已裁掉账号与无关对话；`prototype-workspace.webp` 是早期原型，须保留原型标注。
+
+预演台本轮按已审阅的第 4 版故事线更新，公开正文与证据边界见 [叙事维护记录](MINIMAX-STORY.md)。独立审阅文件中的 GAP 编号、讨论索引和本机路径不进入网站正文。
 
 新增章节：创建正文 JSON 和对应 `{ "caseStudy": "文件名（不含扩展名）" }` 的布局 JSON，再加入三个断点的顺序列表。章节 `id` 是稳定的跳转锚点；删除章节时同时更新首屏 `chapters`。图片需要 `src`、`alt`、`width`、`height`，可选 `caption`。图片点击后打开完整素材。
 

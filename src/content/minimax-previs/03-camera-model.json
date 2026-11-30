@@ -1,11 +1,11 @@
 {
   "id": "camera-model",
   "type": "chapter",
-  "eyebrow": "01 / REFRAME THE MODEL",
-  "title": "One performance. Many ways to shoot it.",
+  "eyebrow": "DESIGNING THE SHOOTING MODEL",
+  "title": "One film set. Many ways to tell the story.",
   "intro": [
-    "The first prototypes treated camera movement too closely as a property of each shot. That made a cut feel like a new animation task, even when it reused the same performance.",
-    "I worked toward three distinct concepts: a scene holds the performance, a camera has its own movement, and a shot chooses which camera and source interval to show. Editing the sequence should not require rebuilding the action."
+    "I pictured the scene as a film-studio set: the location is built, the actors have their blocking, and several cameras can film the same performance. The director then chooses which view to use at each moment.",
+    "Early prototypes placed camera movement inside individual shots. The final model separates them: a camera owns its continuous motion, and a shot selects a camera and a source interval. Trimming a shot leaves the camera’s movement intact."
   ],
   "blocks": [
     {
@@ -70,7 +70,7 @@
       "type": "callout",
       "label": "THE IMPORTANT TRADEOFF",
       "text": "Reusing a camera also means sharing its edits.",
-      "note": "The interface needs to distinguish previewing another camera from replacing the camera used by a shot."
+      "note": "Changing a shared camera affects every shot that references it. Previewing another camera should remain distinct from replacing a shot’s source."
     }
   ],
   "tone": "dark"

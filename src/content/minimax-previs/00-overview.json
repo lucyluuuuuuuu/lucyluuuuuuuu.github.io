@@ -3,9 +3,9 @@
   "type": "hero",
   "tone": "dark",
   "eyebrow": "MINIMAX DESIGN · 3D PREVIS STAGE",
-  "title": "From creative intent",
-  "emphasis": "to editable shots.",
-  "description": "A 3D rehearsal space that helps creators stage the action, direct the camera, and keep shaping what AI makes.",
+  "title": "Before generating video,",
+  "emphasis": "work out the shot.",
+  "description": "An Agent-led 3D stage for rehearsing characters, camera movement and shot sequences inside MiniMax Design.",
   "meta": [
     {
       "label": "My role",
@@ -41,15 +41,23 @@
   "chapters": [
     {
       "id": "opportunity",
-      "label": "The opportunity"
+      "label": "The problem"
     },
     {
-      "id": "camera-model",
-      "label": "Key decisions"
+      "id": "direction",
+      "label": "Product direction"
+    },
+    {
+      "id": "control",
+      "label": "Agent & creator"
+    },
+    {
+      "id": "strategy",
+      "label": "Why build this?"
     },
     {
       "id": "delivery",
-      "label": "Delivery & reflection"
+      "label": "Delivery & learning"
     }
   ]
 }

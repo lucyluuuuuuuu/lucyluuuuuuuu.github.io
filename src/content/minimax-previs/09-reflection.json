@@ -1,17 +1,17 @@
 {
   "id": "reflection",
   "type": "chapter",
-  "eyebrow": "💭 WHAT I TOOK AWAY",
-  "title": "The real design work begins after the first generation.",
+  "eyebrow": "WHAT I TOOK AWAY",
+  "title": "As the Agent improves, rethink where people step in.",
   "intro": [
-    "A first result gives a creator something to react to. The product then has to make that reaction actionable—without losing the work they already value.",
-    "My biggest learning was to treat the editing model as part of the AI experience. Clear objects, shared time, camera ownership and reversible changes matter as much as the prompt box. Building the interaction in code helped me find those boundaries and carry them through to delivery."
+    "This project shifted my focus toward deciding where a creator should intervene. The Agent can carry more of the construction and arrangement, while a person chooses the intent, reviews the result and makes a direct adjustment when it is clearer.",
+    "The film-set model leaves room for rich direction without asking every creator to draw every path. As the underlying models improve, I would keep revisiting that division of work—and how the scenes and decisions remain useful in the next creation."
   ],
   "blocks": [
     {
       "type": "callout",
       "label": "THE PRINCIPLE I WOULD CARRY FORWARD",
-      "text": "Make the next change easier to express—and easier to trust."
+      "text": "Let people decide how to shoot. Design the clearest way to express the next change."
     }
   ],
   "tone": "dark"

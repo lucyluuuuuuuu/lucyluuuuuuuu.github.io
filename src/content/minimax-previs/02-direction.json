@@ -1,48 +1,50 @@
 {
   "id": "direction",
   "type": "chapter",
-  "eyebrow": "🧭 PRODUCT DIRECTION",
-  "title": "What should the product own as models get better?",
+  "eyebrow": "THE STRATEGIC CHALLENGE",
+  "title": "A working stage still needed a reason to last.",
   "intro": [
-    "Early discussions challenged the value of a lightweight stage: if an Agent can build a scene in code—or work with a tool like Blender—why create another environment?",
-    "My decision was to separate scene generation from directing and editing. Better models could improve the starting point. The product needed to preserve the creator’s decisions and make the next change understandable."
+    "In October, engineering asked whether a stronger coding model could overtake a lightweight directing tool. Leadership pushed the concern further: as models became faster and cheaper, might creators prefer the higher ceiling of a professional tool such as Blender?",
+    "The feedback also asked where reusable creative assets would accumulate. I explored professional-tool integration, then made a more fundamental decision: separate the modeling foundation from the scene and shooting plan."
   ],
   "blocks": [
+    {
+      "type": "callout",
+      "label": "THE DIRECTION I CHOSE",
+      "text": "Let the foundation improve. Keep the shooting plan editable."
+    },
     {
       "type": "layers",
       "items": [
         {
-          "label": "THE EXPERIENCE TO BUILD",
-          "title": "An editable directing workflow",
-          "text": "Keep space, movement and camera choices available for the next revision.",
+          "label": "SHOT-PLANNING LAYER",
+          "title": "Organize how the scene is filmed.",
+          "text": "Keep characters, blocking, camera movement and shot intervals available for the next creative decision.",
           "tags": [
-            "Blocking",
+            "Staging",
+            "Character movement",
             "Camera movement",
-            "Shot sequencing",
-            "Local edits"
+            "Shot sequencing"
           ]
         },
         {
-          "label": "THE FOUNDATION THAT CAN EVOLVE",
-          "title": "Scene creation & assets",
-          "text": "Start with lightweight white-block scenes. Leave room for stronger generation and future asset sources.",
+          "label": "MODELING FOUNDATION",
+          "title": "Make room for stronger scene creation.",
+          "text": "Allow the source of geometry to evolve while retaining a scene that the creator and Agent can work with.",
           "tags": [
+            "Editable scenes",
             "Generated geometry",
-            "Semantic objects",
-            "Replaceable generation"
+            "Imported models",
+            "Replaceable execution"
           ]
         }
       ]
     },
     {
-      "type": "callout",
-      "label": "A DELIBERATE SCOPE",
-      "text": "Rehearse the shot before refining the look."
-    },
-    {
       "type": "text",
       "body": [
-        "White-block models made proportion, occlusion and timing visible without requiring production-ready assets. I kept the first experience focused on staging and shooting; final visual treatment remained downstream. Professional-tool interoperability was an extension direction, not a delivered Blender round trip."
+        "I made this separation explicit on October 19. The product’s focus moved toward how a scene is performed and filmed, while the modeling layer could benefit from future improvements.",
+        "The implemented foundation uses a replaceable modeling interface. Blender round-tripping, Tripo and world-model integration remained possible extensions. They were not delivered integrations."
       ]
     }
   ],

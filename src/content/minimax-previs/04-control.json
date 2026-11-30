@@ -1,18 +1,18 @@
 {
   "id": "control",
   "type": "chapter",
-  "eyebrow": "02 / DESIGN FOR REVISION",
-  "title": "Give creators something precise to point to.",
+  "eyebrow": "DIVIDING THE WORK",
+  "title": "Let the Agent arrange. Keep precise edits within reach.",
   "intro": [
-    "The next challenge was the handoff between natural language and direct manipulation. “Move that a little later” only becomes useful when the product knows what “that” refers to.",
-    "I designed selection and reference as part of the editing workflow. A scene object, character path, camera or shot could provide the scope for the next Agent request, while remaining available for manual adjustment."
+    "As the Agent could take on more modeling, character movement and camera work, I made it the primary creation path. I reduced the emphasis on drawing every route and setting every movement by hand.",
+    "But a single keyframe can be easier to adjust directly than to describe again. I kept that option close: creators could ask the Agent to arrange the scene, inspect the result, then make a focused correction when it felt more direct."
   ],
   "blocks": [
     {
       "type": "figure",
       "src": "/assets/images/minimax-previs/path.webp",
       "alt": "A purple continuous character path in the 3D scene paired with path keyframes below",
-      "caption": "Delivered product · Selecting a character path opens its focused timeline. The spatial route and timed keyframes describe the same movement.",
+      "caption": "Desktop product · Entering Edit Path reveals the spatial route and its timed keyframes for local refinement.",
       "width": 2106,
       "height": 1178
     },
@@ -20,35 +20,34 @@
       "type": "points",
       "items": [
         {
-          "title": "Where?",
+          "title": "Give the request a target.",
           "body": [
-            "Select a point directly on the path to understand and adjust its position in the scene."
+            "Reference a character, object, camera or path so the next Agent request has an explicit scope."
           ]
         },
         {
-          "title": "When?",
+          "title": "See the intended change.",
           "body": [
-            "The corresponding timeline point places that moment within the movement."
+            "Review movement in the scene and its timing on the timeline, with the camera view showing the resulting composition."
           ]
         },
         {
-          "title": "What does the camera see?",
+          "title": "Refine one moment directly.",
           "body": [
-            "The monitor connects an edit in space and time to the resulting composition."
+            "Move a path point or adjust a keyframe when direct manipulation is the clearest way to express the change."
           ]
         }
       ]
     },
     {
       "type": "callout",
-      "label": "THE HUMAN–AGENT LOOP",
-      "text": "AI drafts → the creator refines → AI revises a defined part."
+      "label": "THE DIVISION OF WORK",
+      "text": "People direct. The Agent arranges. Direct edits refine."
     },
     {
       "type": "text",
       "body": [
-        "I favored meaningful subjects over raw geometry in reference lists: a whole building or Ferris wheel first, with precise parts available through direct selection. This gave creators a useful level of control without making them navigate every generated primitive.",
-        "With the two engineers focused on Agent capabilities, I translated this into handoff requirements: explicit targets, current editing context, revision protection and undo. A request needed to act on the current scene and respect the scope the creator had chosen."
+        "I aligned these interactions with the two engineers focused on Agent capabilities: requests needed explicit targets, current scene context and reversible changes. This was an Agent-led design direction; the amount of manual intervention still depended on the task."
       ]
     }
   ],

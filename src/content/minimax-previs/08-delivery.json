@@ -1,10 +1,10 @@
 {
   "id": "delivery",
   "type": "chapter",
-  "eyebrow": "🚀 DELIVERY",
-  "title": "From an isolated 3D feature to a connected workflow.",
+  "eyebrow": "DELIVERY & THE NEXT VALIDATION",
+  "title": "An editable shooting plan that continues onto the canvas.",
   "intro": [
-    "The delivered experience connects scene staging, character paths, camera movement, shot sequencing and export back to the canvas. Onboarding and examples make that workflow discoverable inside the desktop product."
+    "The desktop implementation connects scene staging, character paths, camera movement, shot sequencing and export. Editable examples and guided practice provide entry points into that workflow."
   ],
   "blocks": [
     {
@@ -12,8 +12,8 @@
       "label": "CONTINUE THE CREATION",
       "title": "Export the whole sequence—or the shots you need.",
       "body": [
-        "Creators can preview the assembled film or select individual shot clips for export. The output returns to the canvas as video material for the next stage of creation.",
-        "That closes the loop: the rehearsal is both an editable plan and a concrete artifact the creator can use."
+        "Creators can export a full scene sequence or selected shot clips. The resulting video material returns to the canvas for the next stage of creation.",
+        "The scene and shooting plan remain available for revision, while the exported rehearsal provides a reference the creator can use downstream."
       ],
       "figure": {
         "type": "figure",
@@ -28,32 +28,30 @@
       "type": "points",
       "items": [
         {
-          "title": "A connected editing system.",
+          "title": "An editable workflow.",
           "body": [
-            "The final workflow brings spatial layout, time, camera and output into one product experience."
-          ],
-          "label": "DELIVERED"
+            "Scene layout, movement, cameras and shot intervals are connected in the desktop editor."
+          ]
         },
         {
-          "title": "A path to first use.",
+          "title": "A concrete place to begin.",
           "body": [
-            "Editable examples, guided practice and visible generation feedback accompany the core editor."
-          ],
-          "label": "DELIVERED"
+            "Editable examples and native guided practice accompany the core experience."
+          ]
         },
         {
-          "title": "A release-ready handoff.",
+          "title": "A documented delivery milestone.",
           "body": [
-            "The feature reached main and the release branch in November 2026, supported by testing tasks and launch preparation."
-          ],
-          "label": "DELIVERY MILESTONE"
+            "The implementation reached main and a release branch in November 2026, with testing tasks and launch preparation."
+          ]
         }
       ]
     },
     {
       "type": "text",
       "body": [
-        "The evidence at this stage is a delivered workflow and its implementation history. I would evaluate the next phase through first real-project completion, the success of repeated local edits, and the total time and cost of reaching an acceptable downstream video."
+        "The outcome documented here is the implemented workflow and its delivery history. The next validation is a complete creative task: can someone reach the intended staging, revise a specific moment, and use the output in their video?",
+        "Fewer generation attempts, more faithful downstream video and faster onboarding remain outcomes to measure. The delivered editor alone does not establish those gains."
       ]
     }
   ],
